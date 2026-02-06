@@ -1,7 +1,7 @@
 var request = require('supertest');
 describe('loading express', function () {
   var server;
-  beforeEach(function () {
+  before(function () {
     server = require('../server');
   });
   after(function (done) {
